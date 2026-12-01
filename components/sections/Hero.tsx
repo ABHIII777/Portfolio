@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import { CodeBackground } from "@/components/ui/CodeBackground";
 import { Portrait } from "@/components/ui/Portrait";
 
 const year = new Date().getFullYear();
@@ -10,6 +11,7 @@ export function Hero() {
       aria-label="Introduction"
       className="relative overflow-hidden pt-16"
     >
+      <CodeBackground />
       <div className="wrap relative z-10 flex min-h-[calc(100svh-4rem)] flex-col justify-between pb-7 pt-8 md:pt-12">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <p className="eyebrow rise">Portfolio / {year}</p>

@@ -32,9 +32,10 @@ const wallpaper = Array.from({ length: 4 }, () => code).join("\n\n");
 const columns = [0, 1, 2];
 
 /**
- * Site-wide code wallpaper. The base copy is barely visible; a second copy is
- * revealed through a soft circle that follows the pointer, so reading the code
- * under the cursor feels like a small discovery rather than page decoration.
+ * Hero-only code wallpaper. The base copy is barely visible; a second copy is
+ * revealed through a soft circle that follows the pointer within the hero
+ * section, so reading the code under the cursor feels like a small discovery
+ * rather than page decoration.
  */
 export function CodeBackground() {
   const ref = useRef<HTMLDivElement>(null);
@@ -59,8 +60,15 @@ export function CodeBackground() {
 
     const onPointerMove = (event: PointerEvent) => {
       if (event.pointerType === "touch") return;
-      pointerX = event.clientX;
-      pointerY = event.clientY;
+      const rect = node.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      if (x < 0 || x > rect.width || y < 0 || y > rect.height) {
+        onLeave();
+        return;
+      }
+      pointerX = x;
+      pointerY = y;
       node.dataset.active = "true";
       schedule();
     };
