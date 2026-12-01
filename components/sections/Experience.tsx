@@ -15,7 +15,7 @@ export function Experience() {
             </p>
           </header>
 
-          <div className="lg:col-span-8">
+          <div className="lg:col-span-8 lg:ml-[15px]">
             <ol>
               {experiences.map((job) => (
                 <li key={job.id} className="experience-row">
