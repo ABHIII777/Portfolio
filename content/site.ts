@@ -20,7 +20,7 @@ export const site = {
   proof: [
     { value: "9", label: "Systems, full-stack & ML projects" },
     { value: "82%", label: "CNN validation accuracy" },
-    { value: "2027", label: "B.S. Computer Science, expected" },
+    { value: "2027", label: "B.Tech Computer Science, expected" },
   ],
 } as const;
 
@@ -367,7 +367,7 @@ export const certifications: Certification[] = [];
 
 export const education = [
   {
-    degree: "Bachelor of Science in Computer Science",
+    degree: "Bachelor of Technology in Computer Science",
     institution: "Adani University",
     year: "Expected 2027",
     notes:

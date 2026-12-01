@@ -54,7 +54,7 @@ export function Bio() {
               </p>
 
               <p className="mt-5 text-sm leading-relaxed text-ink-soft">
-                I&apos;m finishing a B.S. in Computer Science at Adani
+                I&apos;m finishing a B.Tech in Computer Science at Adani
                 University. I care about the layer below the framework: how
                 requests are framed, how data is modelled, and why a model gets
                 it wrong.
