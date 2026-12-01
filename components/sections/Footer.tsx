@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { site } from "@/content/site";
-import { FooterScene } from "@/components/ui/FooterScene";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 
 const FOOTER_LINKS = [
@@ -80,10 +79,7 @@ export function Footer() {
           </a>
         </div>
 
-        <FooterScene />
-
         <div className="footer-scene-bottom wrap">
-          <small>Finally, some traffic around here.</small>
           <small>Built with Next.js &amp; Tailwind</small>
         </div>
       </div>
